@@ -1,0 +1,8 @@
+criterion,result,passed
+Randomisation valid on the analysed population (SRM p > 0.001),p = 0.329,True
+"Primary metric: significant improvement (p < 0.05, CI above 0)","+2.22 pp, p = 3.5e-17",True
+Practical size: estimate at least +0.5 pp,2.22 pp (CI 1.70 to 2.73),True
+Lift persists in the late days 4-6 (CI above 0),+10% relative (95% CI +3% to +17%),True
+Guardrail: p95 load time worse by less than 10%,+4.3%,True
+Guardrail: refund rate not significantly higher,"+0.88 pp, p = 0.08",True
+Guardrail: sessions per user not significantly lower (CUPED),"+0.003, p = 0.77",True

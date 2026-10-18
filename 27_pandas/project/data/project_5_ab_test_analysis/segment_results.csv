@@ -1,0 +1,8 @@
+segment,n,control_%,treatment_%,lift_pp,ci_low_pp,ci_high_pp,p_value,p_holm,significant_after_correction
+device = android,40926,9.612,12.814,3.202,2.5914,3.81259,0.0,0.0,True
+device = ios,22015,14.46671,14.89987,0.43316,-0.50202,1.36834,0.36391,0.36391,False
+user_type = new,28618,7.93231,9.36952,1.43721,0.78595,2.08848,2e-05,6e-05,True
+user_type = returning,34323,14.14645,17.01679,2.87034,2.10343,3.63725,0.0,0.0,True
+city_tier = tier1,22079,12.78332,14.74342,1.9601,1.05163,2.86857,2e-05,7e-05,True
+city_tier = tier2,25067,11.25227,13.86155,2.60928,1.78905,3.42951,0.0,0.0,True
+city_tier = tier3,15795,9.39163,11.34725,1.95561,1.00526,2.90596,6e-05,0.00011,True

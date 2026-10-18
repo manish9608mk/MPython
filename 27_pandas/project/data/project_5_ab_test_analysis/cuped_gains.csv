@@ -1,0 +1,4 @@
+,correlation,variance_reduction_%,ci_width_plain,ci_width_cuped,CI narrower %
+conversion (pre: orders),0.2603,6.77551,0.01031,0.00995,3.4451
+revenue per user (pre: revenue),0.14874,2.21238,35.62193,35.22534,1.11333
+sessions per user (pre: sessions),0.63629,40.48635,0.05485,0.04231,22.8595

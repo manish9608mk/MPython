@@ -1,0 +1,34 @@
+{
+  "experiment": "new one-page checkout vs old",
+  "unit": "user",
+  "window_days": 7,
+  "alpha": 0.05,
+  "primary_metric": "conversion rate",
+  "valid_population": "android + ios",
+  "srm": {
+    "overall_p": 2.7577353661647155e-12,
+    "by_device": {
+      "android": 0.956902,
+      "ios": 0.097842,
+      "web": 0.0
+    }
+  },
+  "primary_result": {
+    "n_control": 31593.0,
+    "n_treatment": 31348.0,
+    "rate_control": 0.113221,
+    "rate_treatment": 0.135383,
+    "diff": 0.022162,
+    "rel_lift": 0.195742,
+    "ci_low": 0.017009,
+    "ci_high": 0.027315,
+    "z": 8.427396,
+    "p_value": 0.0
+  },
+  "late_period_relative_lift_pct": 10.29,
+  "cuped_ci_narrower_pct": {
+    "conversion (pre: orders)": 3.4,
+    "revenue per user (pre: revenue)": 1.1,
+    "sessions per user (pre: sessions)": 22.9
+  }
+}

@@ -1,0 +1,17 @@
+
+DECISION MEMO: new one-page checkout
+
+RECOMMENDATION
+  1. SHIP to ANDROID: conversion +3.20 pp (95% CI +2.59 to +3.81), significant after correction (Holm p = 0.0000).
+  2. IOS: +0.43 pp (95% CI -0.50 to +1.37), p = 0.36. No significant effect: keep the old checkout on iOS or extend the test (the interval is too wide to rule out a small benefit).
+  3. WEB: DO NOT USE THIS TEST. The web arm is broken (SRM p < 0.001, unbalanced pre-experiment orders). Its apparent +0.74 pp cannot be trusted. Fix the logging bug and re-run.
+
+EVIDENCE
+  - Valid population (android + ios, 62,941 users): conversion 11.32% -> 13.54% (+2.22 pp, p = 3.5e-17). The pooled number including web (+2.07 pp) must not be quoted.
+  - Novelty: the relative lift is +45% in days 0-1 and +10% in days 4-6 after exposure. Plan with the late value.
+  - Guardrails: p95 load time +4.3%, refund rate +0.88 pp (p = 0.08), sessions per user unchanged (CUPED-adjusted).
+  - Estimated value (android + ios, assumptions above): Rs 35.7 million per year at the steady-state lift (Rs 67.9 million if the first-week lift lasted).
+
+RISKS AND NEXT STEPS
+  - Keep a small holdback group after the rollout to measure the long-term effect, and watch refunds and load time.
+  - Use CUPED and a pre-registered duration (no early stopping) in the next test.
