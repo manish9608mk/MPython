@@ -1,0 +1,5 @@
+resource_id,team,environment,region,instance_type,avg_cpu_pct,p95_cpu_pct,avg_memory_pct,baseline_monthly_cost_usd,estimated_monthly_savings_usd,recommendation
+res-0001,payments,production,us-east-1,t3.large,7.958,12.773,25.636555555555557,328.0637,82.015925,Review for rightsizing; validate peak load and SLOs
+res-0013,payments,production,us-east-1,t3.large,7.6866666666666665,11.238499999999998,26.165666666666667,266.4446,66.61115,Review for rightsizing; validate peak load and SLOs
+res-0005,payments,staging,ap-south-1,t3.large,7.921222222222222,12.070999999999996,25.487555555555556,238.2651,59.566275,Review for rightsizing; validate peak load and SLOs
+res-0009,payments,development,ap-southeast-1,t3.large,8.281888888888888,11.9865,25.642333333333333,220.4565552857638,55.11413882144095,Review for rightsizing; validate peak load and SLOs

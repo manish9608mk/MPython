@@ -1,0 +1,2 @@
+line_item_id,billing_date,resource_id,service,region,team,environment,usage_type,usage_quantity,unit,cost_usd,charge_type
+li-0002578,2025-02-26,res-0002,EC2,ap-south-1,ml-platform,staging,ec2-usage,14.395,hours,,Usage

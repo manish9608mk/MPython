@@ -1,0 +1,47 @@
+resource_id,service,resource_type,instance_type,region,team,environment,status,launch_date,project
+res-0001,EC2,Compute,t3.large,us-east-1,payments,production,active,2024-06-17,customer-api
+res-0002,EC2,Compute,m5.large,ap-south-1,ml-platform,staging,active,2024-10-18,data-lake
+res-0003,EC2,Compute,c5.xlarge,ap-southeast-1,payments,development,active,2024-09-26,recommendation
+res-0004,EC2,Compute,t3.medium,us-east-1,ml-platform,production,active,2024-08-18,checkout
+res-0005,EC2,Compute,t3.large,ap-south-1,payments,staging,active,2024-08-17,customer-api
+res-0006,EC2,Compute,m5.large,ap-southeast-1,ml-platform,development,active,2024-11-02,data-lake
+res-0007,EC2,Compute,c5.xlarge,us-east-1,payments,production,active,2024-06-16,recommendation
+res-0008,EC2,Compute,t3.medium,ap-south-1,ml-platform,staging,active,2024-10-04,checkout
+res-0009,EC2,Compute,t3.large,ap-southeast-1,payments,development,active,2024-07-07,customer-api
+res-0010,EC2,Compute,m5.large,us-east-1,ml-platform,production,active,2024-06-17,data-lake
+res-0011,EC2,Compute,c5.xlarge,ap-south-1,payments,staging,active,2024-09-03,recommendation
+res-0012,EC2,Compute,t3.medium,ap-southeast-1,ml-platform,development,active,2024-11-23,checkout
+res-0013,EC2,Compute,t3.large,us-east-1,payments,production,active,2024-10-11,customer-api
+res-0014,EC2,Compute,m5.large,ap-south-1,ml-platform,staging,active,2024-10-16,data-lake
+res-0015,EC2,Compute,c5.xlarge,ap-southeast-1,payments,development,active,2024-10-08,recommendation
+res-0016,EC2,Compute,t3.medium,us-east-1,ml-platform,production,active,2024-10-20,checkout
+res-0017,EC2,Compute,t3.large,ap-south-1,payments,staging,active,2024-09-01,customer-api
+res-0018,EC2,Compute,m5.large,ap-southeast-1,ml-platform,development,active,2024-06-24,data-lake
+res-0019,RDS,Database,db.t3.medium,us-east-1,ml-platform,production,active,2024-10-30,recommendation
+res-0020,RDS,Database,db.m5.large,ap-south-1,payments,staging,active,2024-08-21,checkout
+res-0021,RDS,Database,db.t3.medium,ap-southeast-1,ml-platform,development,active,2024-08-30,customer-api
+res-0022,RDS,Database,db.m5.large,us-east-1,payments,production,active,2024-08-06,data-lake
+res-0023,RDS,Database,db.t3.medium,ap-south-1,ml-platform,staging,active,2024-07-03,recommendation
+res-0024,RDS,Database,db.m5.large,ap-southeast-1,payments,development,active,2024-11-14,checkout
+res-0025,RDS,Database,db.t3.medium,us-east-1,ml-platform,production,active,2024-10-19,customer-api
+res-0026,S3,Object Storage,N/A,ap-southeast-1,data-platform,production,active,2024-09-24,data-lake
+res-0027,S3,Object Storage,N/A,us-east-1,product,staging,active,2024-08-12,recommendation
+res-0028,S3,Object Storage,N/A,ap-south-1,data-platform,development,active,2024-10-27,checkout
+res-0029,S3,Object Storage,N/A,ap-southeast-1,product,production,active,2024-09-07,customer-api
+res-0030,S3,Object Storage,N/A,us-east-1,data-platform,staging,active,2024-08-19,data-lake
+res-0031,S3,Object Storage,N/A,ap-south-1,product,development,active,2024-08-21,recommendation
+res-0032,S3,Object Storage,N/A,ap-southeast-1,data-platform,production,active,2024-07-11,checkout
+res-0033,Lambda,Serverless,N/A,ap-south-1,payments,production,active,2024-06-17,customer-api
+res-0034,Lambda,Serverless,N/A,ap-southeast-1,ml-platform,staging,active,2024-09-08,data-lake
+res-0035,Lambda,Serverless,N/A,us-east-1,payments,development,active,2024-11-07,recommendation
+res-0036,Lambda,Serverless,N/A,ap-south-1,ml-platform,production,active,2024-06-12,checkout
+res-0037,Lambda,Serverless,N/A,ap-southeast-1,payments,staging,active,2024-11-02,customer-api
+res-0038,Lambda,Serverless,N/A,us-east-1,ml-platform,development,active,2024-10-27,data-lake
+res-0039,NAT Gateway,Networking,N/A,ap-south-1,ml-platform,production,active,2024-07-20,recommendation
+res-0040,NAT Gateway,Networking,N/A,ap-southeast-1,payments,staging,active,2024-09-22,checkout
+res-0041,NAT Gateway,Networking,N/A,us-east-1,ml-platform,development,active,2024-06-30,customer-api
+res-0042,NAT Gateway,Networking,N/A,ap-south-1,payments,production,active,2024-10-15,data-lake
+res-0043,CloudWatch,Monitoring,N/A,us-east-1,ml-platform,production,active,2024-10-05,recommendation
+res-0044,CloudWatch,Monitoring,N/A,ap-south-1,payments,staging,active,2024-08-03,checkout
+res-0045,CloudWatch,Monitoring,N/A,ap-southeast-1,ml-platform,development,active,2024-06-13,customer-api
+res-0046,CloudWatch,Monitoring,N/A,us-east-1,payments,production,active,2024-11-22,data-lake

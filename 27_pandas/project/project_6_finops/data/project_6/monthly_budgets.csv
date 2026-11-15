@@ -1,0 +1,13 @@
+budget_month,team,budget_usd,budget_owner
+2025-01,product,310.06,Product Lead
+2025-01,payments,4799.68,Payments Lead
+2025-01,data-platform,403.84,Data Platform Lead
+2025-01,ml-platform,5181.86,Ml Platform Lead
+2025-02,product,287.91,Product Lead
+2025-02,payments,4367.0,Payments Lead
+2025-02,data-platform,411.51,Data Platform Lead
+2025-02,ml-platform,4805.4,Ml Platform Lead
+2025-03,product,355.0,Product Lead
+2025-03,payments,4999.5,Payments Lead
+2025-03,data-platform,350.58,Data Platform Lead
+2025-03,ml-platform,5486.82,Ml Platform Lead

@@ -1,0 +1,7 @@
+service,net_cost_usd,line_items
+EC2,12650.700834962263,1629
+RDS,9653.8923,630
+S3,1963.7176,630
+NAT Gateway,1873.6746,360
+Lambda,1241.2871,540
+CloudWatch,674.0099,360
