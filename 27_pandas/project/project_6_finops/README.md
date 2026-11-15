@@ -2,7 +2,6 @@
 
 ## Files
 - `project_6_cloud_cost_intelligence_finops.ipynb`: guided end-to-end solution.
-- `project_6_cloud_cost_intelligence_finops_practice.ipynb`: exercises with TODO cells.
 - `data/project_6/`: five reproducible synthetic AWS-style CSV datasets.
 
 ## Run
