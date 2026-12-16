@@ -1,6 +1,6 @@
 # Git recovery, review and release workflows
 
-The original Git notes already describe reset, revert, stash, rebase, cherry-pick, tags and conflicts. The [isolated Git lab](03_isolated_git_lab.py) exercises several of these operations without touching your real project.
+The original Git notes already describe reset, revert, stash, rebase, cherry-pick, tags and conflicts. The [isolated Git lab](03_isolated_git_lab.py) exercises several of these operations without touching your real project. The [conflict and recovery lab](05_conflict_and_recovery_lab.py) adds a real merge conflict, cherry-pick, soft reset, reflog and ignore-rule checks.
 
 ## Inspect before changing
 

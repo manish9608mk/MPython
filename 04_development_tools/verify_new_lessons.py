@@ -39,6 +39,7 @@ def main():
         folder = Path(temp)
         run("Logging/configuration", [python, "-B", str(ROOT/"python_tools/02_logging_and_configuration.py")])
         run("Isolated Git workflow", [python, "-B", str(ROOT/"git_and_github/03_isolated_git_lab.py")])
+        run("Git conflict and recovery", [python, "-B", str(ROOT/"git_and_github/05_conflict_and_recovery_lab.py")])
         # Explicit source-path test exercises package imports without install.
         source_env = dict(env, PYTHONPATH=str(PROJECT/"src"))
         run("Package core/import", [python, "-B", "-c",

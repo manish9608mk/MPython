@@ -14,7 +14,7 @@ A gap-first reference library. Existing Python ecosystem, venv, pip and Git note
 | Modern packaging | New | [Typed package with pyproject.toml, src layout, CLI, extras](packaging/example_project/) |
 | Testing | Phase 01/02 assertions and unit tests | [Testing reference](testing/README.md), [pytest unit and integration tests](packaging/example_project/tests/) |
 | Code quality | New | Ruff lint/format, mypy strict, coverage and pre-commit example in the package |
-| Git | [Existing commands and theory](git_and_github/) | [Isolated Git lab](git_and_github/03_isolated_git_lab.py), [recovery and workflows](git_and_github/04_recovery_and_workflows.md) |
+| Git | [Existing commands and theory](git_and_github/) | [Isolated Git lab](git_and_github/03_isolated_git_lab.py), [recovery and workflows](git_and_github/04_recovery_and_workflows.md), [conflict/cherry-pick/reflog lab](git_and_github/05_conflict_and_recovery_lab.py) |
 | GitHub Actions | Existing conceptual notes | [CI reference](ci/README.md), [inactive workflow template](ci/python-checks.example.yml) |
 
 ## Verify
