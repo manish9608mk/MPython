@@ -1,0 +1,61 @@
+# Standalone local learning manifest. Does not deploy the Task API/database.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mpython-http
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mpython-http
+  template:
+    metadata:
+      labels:
+        app: mpython-http
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: http
+          image: python:3.12-slim
+          command: ["python", "-u", "-m", "http.server", "8080", "--bind", "0.0.0.0", "--directory", "/tmp"]
+          ports:
+            - containerPort: 8080
+          resources:
+            requests:
+              cpu: 50m
+              memory: 32Mi
+            limits:
+              cpu: 200m
+              memory: 128Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 8080
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /
+              port: 8080
+            periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: mpython-http
+spec:
+  type: ClusterIP
+  selector:
+    app: mpython-http
+  ports:
+    - port: 80
+      targetPort: 8080

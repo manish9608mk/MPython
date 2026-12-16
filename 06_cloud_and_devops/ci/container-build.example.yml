@@ -1,0 +1,19 @@
+# Inactive reference: copy/adapt only after review; no registry push or deployment.
+name: Container reference build
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate local Compose configuration
+        working-directory: 06_cloud_and_devops/docker/practice/10_task_api_stack
+        env:
+          MPYTHON_DB_PASSWORD: example-only-not-a-secret
+          MPYTHON_SIGNING_SECRET: example-only-not-a-real-signing-secret
+        run: docker compose config --quiet
+      - name: Build local image
+        run: docker build -f 06_cloud_and_devops/docker/practice/10_task_api_stack/Dockerfile -t mpython-task-reference:ci .

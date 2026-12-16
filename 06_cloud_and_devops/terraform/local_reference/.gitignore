@@ -1,0 +1,6 @@
+# Local Terraform artifacts. State and plans can contain sensitive values.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
