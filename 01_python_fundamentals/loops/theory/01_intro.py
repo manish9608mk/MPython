@@ -4,8 +4,8 @@
 
 '''
 Interview Points
-- Use a for loop when you know the number of iterations.
-- Use a while loop when you don't know how many times the loop will run (e.g., user input, waiting for a condition, reading data until the end).
+- Use a for loop to traverse an iterable, even if its length is unknown.
+- Use a while loop when repetition depends on a condition (e.g., user input, waiting for a condition, reading data until the end).
 '''
 
 # 1. for loop
@@ -105,10 +105,12 @@ for i in reversed(range(5)):
 | Loop Type          | Complexity |
 | ------------------ | ---------- |
 | Single loop        | O(n)   |
-| Nested loop        | O(n²)  |
-| Triple nested loop | O(n³)  |
+| Two independent n-step loops | O(n²) |
+| Three independent n-step loops | O(n³) |
 
 
+
+Nested loops are not automatically quadratic; count actual iterations.
 
 When Companies Use Loops
 - for Loop
