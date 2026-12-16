@@ -12,33 +12,35 @@ import re
 # Load environment variables from .env
 load_dotenv()
 
-username = os.getenv("MONGO_USERNAME")
-password = os.getenv("MONGO_PASSWORD")
-cluster = os.getenv("MONGO_CLUSTER")
-database = os.getenv("MONGO_DATABASE")
+from urllib.parse import quote_plus
 
-if not all([username, password, cluster, database]):
-    raise ValueError("MongoDB environment variables are missing.")
+uri = os.getenv("MPYTHON_MONGO_URI")
+database = os.getenv("MPYTHON_MONGO_DB")
 
+if uri:
+    if not database:
+        raise ValueError("Set MPYTHON_MONGO_DB.")
+else:
+    username = os.getenv("MONGO_USERNAME")
+    password = os.getenv("MONGO_PASSWORD")
+    cluster = os.getenv("MONGO_CLUSTER")
+    database = os.getenv("MONGO_DATABASE")
 
-#3
-# Connect to MongoDB
-try:
-    client = MongoClient(
-        f"mongodb+srv://{username}:{password}@{cluster}/"
+    if not all([username, password, cluster, database]):
+        raise ValueError("MongoDB environment variables are missing.")
+
+    uri = (
+        f"mongodb+srv://{quote_plus(username)}:"
+        f"{quote_plus(password)}@{cluster}/"
     )
 
-    client.admin.command("ping")
-    print("MongoDB connected successfully.")
+client = MongoClient(uri, serverSelectionTimeoutMS=5000)
+client.admin.command("ping")
 
-except PyMongoError as e:
-    print(f"MongoDB connection failed: {e}")
-    raise SystemExit(1)
+print("MongoDB connected successfully.")
 
-
-#4
-# Select database and collection
 db = client[database]
+
 video_collection = db["videos"]
 
 

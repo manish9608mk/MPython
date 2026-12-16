@@ -9,21 +9,33 @@ import os
 # Load environment variables from .env
 load_dotenv()
 
-# Get MongoDB credentials from environment variables
-username = os.getenv("MONGO_USERNAME")
-password = os.getenv("MONGO_PASSWORD")
-cluster = os.getenv("MONGO_CLUSTER")
+from urllib.parse import quote_plus
 
-#2
-# Connect to MongoDB
-client = MongoClient(
-    f"mongodb+srv://{username}:{password}@{cluster}/",
-    tlsAllowInvalidCertificates=True
-)
-print(client)
+uri = os.getenv("MPYTHON_MONGO_URI")
+database = os.getenv("MPYTHON_MONGO_DB")
 
-#3
-database = os.getenv("MONGO_DATABASE")
+if uri:
+    if not database:
+        raise ValueError("Set MPYTHON_MONGO_DB.")
+else:
+    username = os.getenv("MONGO_USERNAME")
+    password = os.getenv("MONGO_PASSWORD")
+    cluster = os.getenv("MONGO_CLUSTER")
+    database = os.getenv("MONGO_DATABASE")
+
+    if not all([username, password, cluster, database]):
+        raise ValueError("MongoDB environment variables are missing.")
+
+    uri = (
+        f"mongodb+srv://{quote_plus(username)}:"
+        f"{quote_plus(password)}@{cluster}/"
+    )
+
+client = MongoClient(uri, serverSelectionTimeoutMS=5000)
+client.admin.command("ping")
+
+print("MongoDB connected successfully.")
+
 db = client[database]
 
 
