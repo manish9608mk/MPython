@@ -1,4 +1,4 @@
-'''
+r'''
 ============================================================
                 POSTGRESQL — BASICS
 ============================================================
@@ -345,7 +345,7 @@ EXIT psql
 
 
 
-'''
+r'''
 ============================================================
               RUNNING POSTGRESQL WITH DOCKER
 ============================================================
@@ -383,14 +383,15 @@ See running containers:
 
     docker ps
 
-Start PostgreSQL:
+Start PostgreSQL (set POSTGRES_PASSWORD securely in your local environment first;
+use a disposable container, and never commit the password):
 
     docker run -d \
       --name postgres-learning \
       -e POSTGRES_USER=admin \
-      -e POSTGRES_PASSWORD=admin123 \
+      -e POSTGRES_PASSWORD \
       -e POSTGRES_DB=learning_db \
-      -p 5432:5432 \
+      -p 127.0.0.1:5432:5432 \
       postgres:17
 
 Connect to PostgreSQL:
