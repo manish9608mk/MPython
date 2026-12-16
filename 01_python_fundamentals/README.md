@@ -2,9 +2,9 @@
 
 [Back to main roadmap](../README.md) · [Python learning map](../00_overview/01_python_programming.ipynb) · [Collections map](../00_overview/02_data_structures_collections.ipynb)
 
-This phase is a self-study course. The original lessons and projects are preserved. New numbered lessons fill gaps and explain why Python behaves the way it does. Python 3.10+ is required for the new material; Python 3.12 is a good choice for this repository. No third-party packages are needed here.
+This phase is a permanent Python reference and revision library, not a beginner course or a mandatory study schedule. The original lessons and projects record prior learning; new numbered lessons fill gaps or deepen existing explanations. Added material is not automatically a record of topics personally studied. Python 3.10+ is required for the new material; Python 3.12 is a good choice for this repository. No third-party packages are needed here.
 
-## Study order
+## Topic index — existing material and extensions
 
 | Module | Original material | New lessons |
 | --- | --- | --- |
@@ -20,14 +20,23 @@ This phase is a self-study course. The original lessons and projects are preserv
 | 10. Practice | — | [25 concept questions + 20 coding tasks + challenges](practice/01_questions.md), [concept answers](practice/03_concept_answers.md), [coding solutions](practice/02_solutions.py) |
 | 11. Integrated project | — | [Student Record Manager and unit tests](projects/) |
 
-## How to study (read → predict → run → modify → rebuild)
+## Gap-first navigation
 
-1. Read the explanation and predict the output before running.
-2. Execute the examples and understand every assertion.
-3. Change values and intentionally test boundary cases.
-4. Solve the practice questions without reading answers.
-5. Reimplement the integrated project without copying.
-6. Explain the complexity and design choices in your own words.
+The following classification describes repository coverage, not the owner's personal knowledge. Skip familiar topics; use original lessons for quick revision and extensions only where needed.
+
+| Existing foundation | Gaps or deeper treatment added |
+| --- | --- |
+| Basic syntax, input, sequences | Explicit conversions, float precision, operator precedence, Unicode, object references and copying |
+| Lists and comprehensions | Nested aliasing, stable key-based sorting and operation costs |
+| Tuples | Hashability and composite keys |
+| Sets | Symmetric difference, subset relations, frozenset and ordered deduplication |
+| Dictionaries | Live views, mutable defaults, grouping and dictionary comprehensions |
+| Conditions | Operand-returning boolean operators, short-circuiting, distinguishing None from zero, match-case |
+| Loops | Iterator exhaustion, strict zip, lazy built-ins and accurate complexity analysis |
+| Collection revision checklist | Counter, defaultdict, deque, heapq and bisect with examples |
+| Existing problem exercises | Optional reusable patterns: frequency maps, two pointers, windows, prefix sums and binary search |
+
+[Additional practice](practice/01_questions.md) and the [integrated project](projects/) are optional reference material, not a requirement to repeat previously learned concepts.
 
 ## Run
 
@@ -51,7 +60,7 @@ The verifier executes the new noninteractive examples and the project unit tests
 - Functions appear here for readable practice; detailed function design, namespaces/LEGB, custom iterators, context managers, exception design, OOP and internals continue in [Phase 02](../02_advanced_python/).
 - Trees, graphs, dynamic programming and full DSA coverage are beyond this foundation module.
 
-## Exit checklist
+## Optional self-check
 
 - [ ] Explain types, conversions, operators, truthiness, identity and mutability.
 - [ ] Select a suitable built-in collection and explain operation costs.
@@ -59,4 +68,4 @@ The verifier executes the new noninteractive examples and the project unit tests
 - [ ] Solve all practice tasks and verify edge cases.
 - [ ] Rebuild the student record manager and run its tests.
 
-Do not mark these complete merely because the files exist.
+Use this checklist only to identify gaps worth revisiting. Keep personal learning progress separate from repository coverage.
