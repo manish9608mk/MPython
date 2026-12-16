@@ -6,7 +6,7 @@ Common Set Methods
 | `add(x)`     | Add an element                       |
 | `remove(x)`  | Remove an element (error if missing) |
 | `discard(x)` | Remove safely (no error if missing)  |
-| `pop()`      | Remove a random element              |
+| `pop()`      | Remove an arbitrary element (not random sampling)              |
 | `clear()`    | Remove all elements                  |
 | `copy()`     | Make a copy                          |
    etc.
