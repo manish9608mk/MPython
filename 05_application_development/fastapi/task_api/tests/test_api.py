@@ -82,3 +82,9 @@ def test_token_validation_and_docs(client):
     health = c.get("/health")
     assert health.json() == {"status":"ok"} and health.headers["X-Request-ID"]
     assert "/api/v1/tasks" in c.get("/openapi.json").json()["paths"]
+
+def test_validation_does_not_echo_password(client):
+    c,_ = client
+    response = c.post("/api/v1/users",json={"username":"alice","password":"too-short"})
+    assert response.status_code == 422
+    assert "too-short" not in response.text

@@ -7,6 +7,7 @@ from uuid import uuid4
 import jwt
 from fastapi import APIRouter, Depends, FastAPI, HTTPException, Query, Request, Response
 from fastapi.responses import JSONResponse
+from fastapi.exceptions import RequestValidationError
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from sqlalchemy import create_engine, event
 from sqlalchemy.engine import make_url
@@ -75,6 +76,13 @@ def create_app(database_url: str, secret: str, *, initialize: bool = False):
     @app.exception_handler(service.Conflict)
     async def conflict(_request: Request, _error: service.Conflict):
         return JSONResponse(status_code=409, content={"detail":"Duplicate record"})
+
+    @app.exception_handler(RequestValidationError)
+    async def invalid_request(_request: Request, error: RequestValidationError):
+        # Default errors may contain raw input, including a password.
+        # Return locations and error codes only; never echo input/ctx.
+        detail = [{"loc":list(item["loc"]),"type":item["type"]} for item in error.errors()]
+        return JSONResponse(status_code=422,content={"detail":detail})
 
     @app.get("/health")
     def health():
