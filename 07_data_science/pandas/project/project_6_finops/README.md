@@ -261,7 +261,7 @@ project_6_finops/
 ```bash
 git clone https://github.com/manish9608mk/MPython.git
 
-cd MPython/27_pandas/project/project_6_finops
+cd MPython/07_data_science/pandas/project/project_6_finops
 ```
 
 ### Step 2: Create a Virtual Environment (Recommended)
@@ -372,7 +372,7 @@ By completing this project, the following skills are demonstrated:
 
 **Repository:** [MPython](https://github.com/manish9608mk/MPython)
 
-**Project Location:** `27_pandas/project/project_6_finops/`
+**Project Location:** `07_data_science/pandas/project/project_6_finops/`
 
 ---
 

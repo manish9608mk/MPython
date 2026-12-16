@@ -2,6 +2,31 @@
 
 My Python learning journey from fundamentals to advanced topics, with hands-on practice, projects, and real-world development tools.
 
+## Learning roadmap
+
+Start with [the overview](00_overview/), then follow the seven learning phases:
+
+| Phase | Topics |
+| --- | --- |
+| [Python Fundamentals](01_python_fundamentals/) | basics, list, tuples, sets, dictionary, conditionals, loops |
+| [Advanced Python](02_advanced_python/) | functions, oop, decorators, file handling, exception handling, json |
+| [Databases and APIs](03_databases_and_apis/) | sqlite, rest api, mongodb, postgresql |
+| [Development Tools](04_development_tools/) | virtual environment, python tools, git and github |
+| [Application Development](05_application_development/) | gemini ai, streamlit |
+| [Cloud and DevOps](06_cloud_and_devops/) | docker, aws |
+| [Data Science and Analytics](07_data_science/) | numpy, pandas |
+
+Each topic keeps its original internal layout. Run examples from their own project directory rather than from the repository root. See [environment and migration instructions](MIGRATION.md).
+
+## Featured data projects
+
+- [customer churn predictor](07_data_science/pandas/project/project_1_customer_churn_predictor.ipynb)
+- [food delivery eta predictor](07_data_science/pandas/project/project_2_food_delivery_eta_predictor.ipynb)
+- [retail demand forecasting](07_data_science/pandas/project/project_3_retail_demand_forecasting.ipynb)
+- [customer segmentation rfm](07_data_science/pandas/project/project_4_customer_segmentation_rfm.ipynb)
+- [ab test analysis](07_data_science/pandas/project/project_5_ab_test_analysis.ipynb)
+- [finops](07_data_science/pandas/project/project_6_finops/)
+
 ## Topics Covered
 
 - Python Programming
