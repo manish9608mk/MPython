@@ -1,0 +1,53 @@
+# Start only a local learning stack. Never reuse real credentials.
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: lab
+      POSTGRES_DB: tasks
+      POSTGRES_PASSWORD: ${MPYTHON_DB_PASSWORD:?set a disposable password}
+    volumes:
+      - task_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lab -d tasks"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: "no"
+    networks: [backend]
+  api:
+    build:
+      context: ../../../..
+      dockerfile: 06_cloud_and_devops/docker/practice/10_task_api_stack/Dockerfile
+    environment:
+      POSTGRES_USER: lab
+      POSTGRES_DB: tasks
+      POSTGRES_PASSWORD: ${MPYTHON_DB_PASSWORD:?set a disposable password}
+      MPYTHON_SIGNING_SECRET: ${MPYTHON_SIGNING_SECRET:?set a random signing secret}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${MPYTHON_API_PORT:-18080}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).close()"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    cpus: 1.0
+    restart: "no"
+    networks: [backend]
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+networks:
+  backend:
+volumes:
+  task_data:

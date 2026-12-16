@@ -1,0 +1,19 @@
+# Dockerfile-specific rules: only necessary paths in the build context.
+**
+!05_application_development/
+!05_application_development/fastapi/
+!05_application_development/fastapi/task_api/
+!05_application_development/fastapi/task_api/app/
+!05_application_development/fastapi/task_api/app/*.py
+!05_application_development/fastapi/task_api/migrations/
+!05_application_development/fastapi/task_api/migrations/env.py
+!05_application_development/fastapi/task_api/migrations/script.py.mako
+!05_application_development/fastapi/task_api/migrations/versions/
+!05_application_development/fastapi/task_api/migrations/versions/*.py
+!05_application_development/fastapi/task_api/alembic.ini
+!06_cloud_and_devops/
+!06_cloud_and_devops/docker/
+!06_cloud_and_devops/docker/practice/
+!06_cloud_and_devops/docker/practice/10_task_api_stack/
+!06_cloud_and_devops/docker/practice/10_task_api_stack/requirements.txt
+!06_cloud_and_devops/docker/practice/10_task_api_stack/start.py
