@@ -11,7 +11,26 @@ def fetch_random_user_freeapi():
 
   # Send a GET request to the API.
   # The API server processes our request and sends back a response.
-  response = requests.get(url)
+  try:
+    response = requests.get(url, timeout=10)
+    response.raise_for_status()
+  except (requests.exceptions.ConnectionError, requests.exceptions.Timeout) as error:
+    if isinstance(error, requests.exceptions.SSLError):
+      raise
+
+    print("FreeAPI unavailable. Using JSONPlaceholder sample user.")
+    fallback = requests.get(
+      "https://jsonplaceholder.typicode.com/users/1",
+      timeout=10
+    )
+    fallback.raise_for_status()
+    user = fallback.json()
+
+    return (
+      user["username"],
+      "Not provided by JSONPlaceholder",
+      user["address"]["geo"]["lat"]
+    )
 
   # Convert the JSON response into a Python object.
   # Usually, the API returns JSON, which becomes a Python dictionary/list.

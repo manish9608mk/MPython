@@ -7,7 +7,26 @@ def fetch_random_user_freeapi():
   url = "https://api.freeapi.app/api/v1/public/randomusers/user/random"
 
   # Send GET request with a 10-second timeout
-  response = requests.get(url, timeout=10)
+  try:
+    response = requests.get(url, timeout=10)
+    response.raise_for_status()
+  except (requests.exceptions.ConnectionError, requests.exceptions.Timeout) as error:
+    if isinstance(error, requests.exceptions.SSLError):
+      raise
+
+    print("FreeAPI unavailable. Using JSONPlaceholder sample user.")
+    fallback = requests.get(
+      "https://jsonplaceholder.typicode.com/users/1",
+      timeout=10
+    )
+    fallback.raise_for_status()
+    user = fallback.json()
+
+    return (
+      user["username"],
+      "Not provided by JSONPlaceholder",
+      user["address"]["geo"]["lat"]
+    )
 
   # Raise an exception if the server returns an HTTP error
   # such as 400, 404, 500, etc.

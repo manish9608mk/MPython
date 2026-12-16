@@ -4,7 +4,26 @@ import requests
 #2 method for retrieving data like username, country, latitude, city etc.
 def fetch_random_user_freeapi():
   url = "https://api.freeapi.app/api/v1/public/randomusers/user/random"
-  response = requests.get(url)
+  try:
+    response = requests.get(url, timeout=10)
+    response.raise_for_status()
+  except (requests.exceptions.ConnectionError, requests.exceptions.Timeout) as error:
+    if isinstance(error, requests.exceptions.SSLError):
+      raise
+
+    print("FreeAPI unavailable. Using JSONPlaceholder sample user.")
+    fallback = requests.get(
+      "https://jsonplaceholder.typicode.com/users/1",
+      timeout=10
+    )
+    fallback.raise_for_status()
+    user = fallback.json()
+
+    return (
+      user["username"],
+      "Not provided by JSONPlaceholder",
+      user["address"]["geo"]["lat"]
+    )
   data = response.json()
 
   #3
