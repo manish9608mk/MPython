@@ -1,0 +1,6 @@
+# Optional Phase 03 libraries. Install only in a dedicated virtual environment.
+# Compatible major-version ranges, not a lockfile.
+psycopg[binary]>=3.2,<4
+psycopg-pool>=3.2,<4
+SQLAlchemy>=2.0,<2.1
+pymongo>=4.10,<5
