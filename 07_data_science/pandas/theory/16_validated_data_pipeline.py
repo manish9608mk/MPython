@@ -27,7 +27,7 @@ def reconcile(orders, products):
              & frame["unit_cents"].mod(1).eq(0)).fillna(False)
     rejected = frame.loc[~valid].assign(reason="invalid_or_duplicate")
     clean = frame.loc[valid].copy()
-    clean[["quantity","unit_cents"]] = clean[["quantity","unit_cents"]].astype("int64")
+    clean = clean.astype({"quantity":"int64","unit_cents":"int64"})
     joined = clean.merge(products[["sku","category"]],on="sku",how="left",
                          validate="many_to_one",indicator=True)
     unknown = joined.loc[joined["_merge"].eq("left_only"),frame.columns].assign(reason="unknown_sku")

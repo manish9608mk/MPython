@@ -2,10 +2,37 @@
 
 [Back to the roadmap](../README.md)
 
-## Topics
+## Reference index
 
-- [numpy](numpy/)
-- [pandas](pandas/)
+| Area | Existing material | Additional reference |
+| --- | --- | --- |
+| NumPy | [Theory and projects](numpy/) | [Memory, views, numerical stability, linear algebra](numpy/theory/13_memory_and_numerical_stability.py) |
+| Pandas | [15 chapters and six business projects](pandas/) | [Validated data pipeline and reconciliation](pandas/theory/16_validated_data_pipeline.py) |
+| Visualization | [Matplotlib, Seaborn, EDA and model plots](pandas/theory/15_visualization_basics.ipynb) | Retained; no duplicate plotting project |
+| Statistics | [Existing A/B experiment project](pandas/project/project_5_ab_test_analysis.ipynb) | [Probability, variance, bootstrap and exact randomization](statistics/01_probability_and_inference.py) |
+| Machine learning | Existing NumPy logistic/ridge regression, PCA, K-means, temporal evaluation | [Model families, evaluation and lifecycle](machine_learning/01_learning_and_evaluation.md) |
+| Scikit-learn | New dedicated examples | [Classification and grid search](machine_learning/02_classification_pipeline.py), [regression and time/group splits](machine_learning/03_regression_and_splits.py), [PCA, K-means, DBSCAN](machine_learning/04_clustering_and_pca.py) |
+
+## Verify only the new additions
+
+From this phase, Python 3.10+:
+
+    python3 verify_new_lessons.py
+
+Default mode checks syntax/layout and the standard-library statistics lesson. If an existing isolated Python environment already includes NumPy and pandas, reuse its interpreter:
+
+    /tmp/mpython-phase05-apps/bin/python verify_new_lessons.py --arrays
+
+The path above is an example from the local verification workflow; use your own environment if it differs. Do not install anything globally. If scikit-learn is already available in that environment, add --ml (which also runs the array checks). If not, and you want to run ML verification, install only the missing dependency inside the existing compatible virtual environment:
+
+    /tmp/mpython-phase05-apps/bin/python -m pip install --no-cache-dir 'scikit-learn>=1.5,<2'
+    /tmp/mpython-phase05-apps/bin/python -m pip check
+    /tmp/mpython-phase05-apps/bin/python verify_new_lessons.py --ml
+
+The ML dependency is optional; no package installation is initiated by the verifier. It uses synthetic data, small sample sizes and single-process model selection; no downloads, cloud calls, persisted models or generated datasets. Numerical library thread counts are limited for the new labs. The six original business notebooks are not rerun by this verifier. Their earlier cleanup verification is separate. Existing requirements are unchanged. Model monitoring, deployment, feature stores and distributed training are reference topics, not implemented production systems.
+
+[Official scikit-learn documentation](https://scikit-learn.org/stable/) · [NumPy copies and views](https://numpy.org/doc/stable/user/basics.copies.html)
+
 
 Run each example from its original project folder. Use its own dependency file when present. See [environment setup](../MIGRATION.md).
 
