@@ -1,0 +1,16 @@
+# Local hooks deliberately reuse the active development environment.
+# Run from this project with pre-commit run --all-files only if it is
+# the root of a standalone Git repository. See README for MPython monorepo use.
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: Ruff lint
+        entry: python -m ruff check .
+        language: system
+        pass_filenames: false
+      - id: ruff-format
+        name: Ruff format check
+        entry: python -m ruff format --check .
+        language: system
+        pass_filenames: false
