@@ -13,7 +13,7 @@ print()
 # # Using List Comprehension
 # A shorter and more Pythonic way to create a new list. 
 marks = [20,30,40,50,60,70]
-new_marks = [x+5 for x in marks]
+new_marks = [x+2 for x in marks]
 
 print(marks)
 print(new_marks)
