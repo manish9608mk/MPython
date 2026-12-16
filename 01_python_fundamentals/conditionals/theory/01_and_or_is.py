@@ -17,7 +17,7 @@ else:
 
 
 
-# or 
+# or — boolean demonstration only: this is NOT a safe authorization rule.
 print('============ or ==============')
 
 
@@ -25,7 +25,7 @@ user = 'admin'
 logged_in = False
 
 if user == 'admin' or logged_in:
-  print('Admin page')
+  print('At least one condition is true')
 else:
   print('Bad credientials')
 
@@ -54,7 +54,7 @@ else:
 
 
 
-# is keyword -- it is a object identity or address
+# is keyword -- tests object identity, not a portable memory address
 # two object is actually be equal but not be the same object in memory
 print('====================== is =============')
 
