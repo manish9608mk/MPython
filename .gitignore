@@ -16,3 +16,24 @@ env/
 
 # Jupyter notebooks
 .ipynb_checkpoints/
+
+# Reproducible Pandas project outputs (raw input datasets stay tracked)
+/07_data_science/pandas/project/data/project_1_customer_churn_predictor/call_list_top.csv
+/07_data_science/pandas/project/data/project_1_customer_churn_predictor/customers_clean.csv
+/07_data_science/pandas/project/data/project_1_customer_churn_predictor/features_test.csv
+/07_data_science/pandas/project/data/project_1_customer_churn_predictor/features_train.csv
+/07_data_science/pandas/project/data/project_2_food_delivery_eta_predictor/orders_clean_features.csv
+/07_data_science/pandas/project/data/project_2_food_delivery_eta_predictor/test_predictions.csv
+/07_data_science/pandas/project/data/project_3_retail_demand_forecasting/daily_features.csv
+/07_data_science/pandas/project/data/project_3_retail_demand_forecasting/policy_comparison.csv
+/07_data_science/pandas/project/data/project_4_customer_segmentation_rfm/customer_features.csv
+/07_data_science/pandas/project/data/project_4_customer_segmentation_rfm/customer_segments.csv
+/07_data_science/pandas/project/data/project_4_customer_segmentation_rfm/segment_profile.csv
+/07_data_science/pandas/project/data/project_5_ab_test_analysis/analysis_table_valid_users.csv
+/07_data_science/pandas/project/data/project_5_ab_test_analysis/cuped_gains.csv
+/07_data_science/pandas/project/data/project_5_ab_test_analysis/decision_checks.csv
+/07_data_science/pandas/project/data/project_5_ab_test_analysis/novelty_by_period.csv
+/07_data_science/pandas/project/data/project_5_ab_test_analysis/segment_results.csv
+
+# Local verification environments
+.venv-verification/
