@@ -27,6 +27,10 @@ Each topic keeps its original internal layout. Run examples from their own proje
 - [ab test analysis](07_data_science/pandas/project/project_5_ab_test_analysis.ipynb)
 - [finops](07_data_science/pandas/project/project_6_finops/)
 
+## Coverage and evidence
+
+This learning repository contains theory notes, exercises and educational project implementations. Coverage does not imply mastery, independent authorship, production deployment or professional experience. See [detailed coverage](00_overview/topics_covered.ipynb) and the [learning roadmap](00_overview/learning_roadmap.ipynb).
+
 ## Topics Covered
 
 - Python Programming
@@ -47,7 +51,8 @@ Each topic keeps its original internal layout. Run examples from their own proje
 - AI & Data
   - Gemini API
   - NumPy
-  - Pandas
+  - Pandas (tabular analytics and feature engineering)
+  - Applied ML and statistics (NumPy-based educational case studies)
 - Streamlit
 - Docker & Containerization
 - AWS & Cloud
@@ -65,9 +70,14 @@ Each topic keeps its original internal layout. Run examples from their own proje
 - API Authentication Practice
 - Gemini AI Chatbot
 - Streamlit Applications & Dashboards
-- FastAPI Applications
-- Dockerized Applications
+- Basic FastAPI GET endpoint
+- Dockerfile and basic Compose examples
 - NumPy Student Performance Analysis
+- Six educational data projects listed above, including synthetic AWS-style FinOps analytics
+
+## Verification scope
+
+Local cleanup verification at commit `acd3663`: 71 checks passed, 0 failed, 1 external-service check skipped. All six featured notebooks executed and 16 generated CSV outputs were recreated. A repeat on the primary worktree passed 63 checks with zero failures; dependency installation was skipped on that repeat run. Live MongoDB, Gemini API, AWS and Docker runtime were not tested. AWS service lessons are primarily theory; PostgreSQL and FastAPI are foundational/in progress.
 
 ## Goal
 
