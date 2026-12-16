@@ -31,6 +31,11 @@ Stop using docker compose down. This preserves the named data volume. Only when 
 - Never pass credentials as Docker build arguments or bake them into layers. Environment-based secrets here are a local convenience, not a production secret store.
 - Single-instance migration is appropriate for this demo, not concurrent rolling deployments. A real deployment uses separate migrations, readiness, HTTPS, robust secret delivery, backups and monitoring.
 
-The default verifier does not start containers. A successful Compose config check is not proof of a working live stack.
+Local integration verification passed: health checks,
+registration, JWT login, unauthorized-access rejection,
+task CRUD and database persistence after container recreation.
+The rebuilt image matched all 27 recorded Python dependencies.
+
+A Compose config check alone does not prove runtime behavior.
 
 Official references: https://docs.docker.com/build/building/multi-stage/ and https://docs.docker.com/compose/how-tos/startup-order/

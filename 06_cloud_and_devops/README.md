@@ -26,6 +26,13 @@ Use local or simulated examples before working with live cloud services.
 
 Review resource costs and cleanup instructions before deployment.
 
+Local Docker builds, port mapping, volume persistence,
+networking, Compose and the FastAPI/PostgreSQL stack
+have passed practical verification. The AWS SDK Stubber
+lab passed without contacting AWS.
+
+Terraform and Kubernetes deployment remain unverified.
+
 ## Boundaries
 
 Kubernetes manifest inspection is not server-side validation or deployment. The CI sample is inactive. AWS architecture, Terraform cloud provider integration, ECR/ECS deployment, real monitoring infrastructure, image vulnerability scans and FinOps cloud billing remain study/manual practice topics. The old examples have not been exhaustively audited line by line. No paid services or cloud resources were created by this expansion.

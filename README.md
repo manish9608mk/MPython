@@ -12,9 +12,9 @@ Start with [the overview](00_overview/), then follow the seven learning phases:
 | [Advanced Python](02_advanced_python/) | functions, oop, decorators, file handling, exception handling, json |
 | [Databases and APIs](03_databases_and_apis/) | sqlite, rest api, mongodb, postgresql |
 | [Development Tools](04_development_tools/) | virtual environment, python tools, git and github |
-| [Application Development](05_application_development/) | gemini ai, streamlit |
-| [Cloud and DevOps](06_cloud_and_devops/) | docker, aws |
-| [Data Science and Analytics](07_data_science/) | numpy, pandas |
+| [Application Development](05_application_development/) | Gemini AI, Streamlit, FastAPI |
+| [Cloud and DevOps](06_cloud_and_devops/) | Docker, AWS, Terraform, Kubernetes, observability |
+| [Data Science and Analytics](07_data_science/) | NumPy, Pandas, statistics, machine learning |
 
 Each topic keeps its original internal layout. Run examples from their own project directory rather than from the repository root. See [environment and migration instructions](MIGRATION.md).
 
@@ -75,9 +75,36 @@ This learning repository contains theory notes, exercises and educational projec
 - NumPy Student Performance Analysis
 - Six educational data projects listed above, including synthetic AWS-style FinOps analytics
 
-## Verification scope
+## Local verification
 
-Local cleanup verification at commit `acd3663`: 71 checks passed, 0 failed, 1 external-service check skipped. All six featured notebooks executed and 16 generated CSV outputs were recreated. A repeat on the primary worktree passed 63 checks with zero failures; dependency installation was skipped on that repeat run. Live MongoDB, Gemini API, AWS and Docker runtime were not tested. AWS service lessons are primarily theory; PostgreSQL and FastAPI are foundational/in progress.
+Selected practicals verified on macOS ARM64 with Python 3.12
+and Docker Desktop, December 2026.
+
+| Module | Verified result |
+| --- | --- |
+| Environments | 13/13 passed pip check; 346 pinned entries matched |
+| MongoDB | Local MongoDB 8.0, CRUD, indexes and aggregation |
+| PostgreSQL | SQL queries, Psycopg and connection pooling |
+| SQLAlchemy | Models and sessions |
+| Packaging | 14 tests, lint, type checks and package build |
+| REST API | 42 mocked checks, local HTTP and JSONPlaceholder examples |
+| Streamlit | Eight applications launched locally |
+| FastAPI | Local API tests, authentication and CRUD |
+| Gemini | Eight provider-independent tests passed |
+| NumPy | Four notebooks executed |
+| Pandas | Six project notebooks executed |
+| Machine Learning | Three scikit-learn practical scripts executed |
+| AWS SDK | Offline S3 Stubber lab passed |
+| Docker | Builds, volumes, networking, Compose and PostgreSQL persistence |
+
+Docker application requirements contain 41 pinned entries
+across two separate images.
+
+These results cover selected practicals, not every file.
+Live Gemini, MongoDB Atlas, FreeAPI and AWS service
+connectivity are not verified. Terraform, Kubernetes and
+other infrastructure references are not verified deployments.
+This is an educational repository, not a production system.
 
 ## Goal
 

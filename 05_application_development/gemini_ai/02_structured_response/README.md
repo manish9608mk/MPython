@@ -13,6 +13,10 @@ The original chatbot remains a learning prototype. Its model names and fallback 
 
 ## Verification
 
-    python -m pytest -q test_reference.py
+Use the existing chatbot virtual environment:
+
+    ../01_chatbot_using_gemini/.venv/bin/python -m pytest -q test_reference.py
+
+All eight offline tests passed locally.
 
 No external calls or credentials required. The live_example.py adapter is deliberately excluded. Only run it in an authorized environment with explicit permission, an available compatible model, and understood quota/privacy terms. See https://ai.google.dev/gemini-api/docs/structured-output and https://ai.google.dev/gemini-api/docs/models for current provider guidance. The live SDK path and actual response quality are not verified by offline tests.

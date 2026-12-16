@@ -33,7 +33,7 @@ Keep API keys and credentials private.
 ## Boundaries
 
 - Read the project READMEs for manual local execution. The Task API is not production-ready. It has no token revocation/refresh, public deployment, distributed rate limiting or external identity provider.
-- SQLAlchemy uses SQLite in the automated tests; PostgreSQL live integration remains separate.
+- SQLite automated tests and local Docker PostgreSQL integration have passed.
 - Streamlit tests simulate UI interaction, not real browser rendering.
 - Gemini offline tests validate application logic, not model availability, SDK network behavior or output quality. Original model names remain unverified; new adapter requires explicit configuration and authorized live use.
-- No live AI requests, deployment, or existing project rewrites are included. Legacy code has not received an exhaustive line-by-line audit.
+- Eight Gemini offline tests passed. Eight Streamlit applications launched locally. Live AI responses and public deployment remain unverified. Legacy code has not received an exhaustive line-by-line audit.

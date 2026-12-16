@@ -19,16 +19,28 @@ A gap-first Python reference library. Existing SQLite, MongoDB and REST projects
 
 ## Manual execution
 
-Run SQLite examples directly using Python's built-in sqlite3.
+Use separate virtual environments for MongoDB, REST API,
+PostgreSQL and SQLAlchemy. Install their requirements-lock.txt.
 
-For external database drivers and REST APIs, create or activate
-the corresponding project virtual environment.
-Install only the libraries required by the current exercise.
+SQLite examples use Python's built-in sqlite3.
+
+MongoDB projects accept MPYTHON_MONGO_URI and MPYTHON_MONGO_DB
+for disposable local databases. Existing Atlas configuration
+is supported when a local URI is not configured.
+
+REST lessons use JSONPlaceholder sample-user data when
+FreeAPI has a connection failure or timeout.
+TLS errors are not silently ignored. JSONPlaceholder writes
+are simulated; never send real authentication tokens to it.
+
+Local MongoDB CRUD, indexing and aggregation, PostgreSQL
+queries and connection pooling, SQLAlchemy sessions and
+REST fallback checks have passed.
+
+Atlas and FreeAPI live connectivity remain unverified.
 
 See [PostgreSQL](postgresql/README.md) and
 [SQLAlchemy](sqlalchemy/README.md) for project instructions.
-
-Use disposable learning databases and keep credentials private.
 
 ## Reference boundaries
 

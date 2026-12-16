@@ -29,6 +29,13 @@ Run FinOps from pandas/project/project_6_finops/.
 
 Preserve the original datasets and relative file paths.
 
+Local verification: four NumPy notebooks, six Pandas
+project notebooks and three scikit-learn practical scripts
+executed successfully.
+
+The notebook verification used temporary copies where needed
+to protect original tracked datasets and figures.
+
 ## Reproducible project outputs
 
 The five main Pandas project notebooks generate their cleaned datasets, feature tables, predictions and reports when run from `pandas/project/` (use Run All from the beginning). These specific generated CSV outputs are ignored by Git to keep the repository lean. Raw input datasets, notebooks, figures and FinOps files remain tracked. The outputs are recreated in their original locations; do not delete input datasets or skip the earlier notebook cells.

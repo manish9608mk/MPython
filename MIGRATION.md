@@ -2,17 +2,22 @@
 
 This change groups topics by learning phase. The original topic-internal layouts, datasets, databases, Docker build contexts and dependency files are kept together. No application dependencies or business logic are intentionally changed.
 
-## Safest local migration
+## Current repository setup
 
-Keep your old checkout and any local data, uncommitted changes, virtual environments and .env files intact. On an existing clone, run:
+The phase-wise structure is now available on main.
 
-```bash
-git fetch origin
-git worktree add -b phase-wise-local ../MPython-phase-wise origin/phase-wise-restructure
-cd ../MPython-phase-wise
-```
+For an existing clean checkout:
 
-Alternatively, after the changes have been merged, use a fresh clone of main. Do not copy an old virtual environment into a moved project: its executables can contain absolute paths. Before leaving an old environment, activate it and save its dependencies with `python -m pip freeze > /path/to/local-backup-requirements.txt` (use a private local path). Never commit .env or secrets. Copy only necessary local config files manually to the corresponding new project, never post their values.
+    git pull --ff-only origin main
+
+For a fresh checkout:
+
+    git clone https://github.com/manish9608mk/MPython.git
+    cd MPython
+
+Back up local configuration and data before migrating.
+Recreate virtual environments instead of moving them.
+Never commit credentials or .env files.
 
 ## New locations
 
@@ -45,26 +50,34 @@ Alternatively, after the changes have been merged, use a fresh clone of main. Do
 | `26_numpy/` | `07_data_science/numpy/` |
 | `27_pandas/` | `07_data_science/pandas/` |
 
-## Create a fresh environment (macOS/Linux)
+## Project-specific environments
 
-For an individual project, change into the project directory that contains its requirements.txt. Run:
+Use Python 3.12 and a separate environment per project.
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-```
+From the relevant dependency-file directory:
 
-If no requirements file exists, install the dependencies documented for that project, or use your saved dependency list. For Gemini, use `05_application_development/gemini_ai/01_chatbot_using_gemini/`; for Streamlit, use `05_application_development/streamlit/`. Run the original entry point from the relevant project directory. Re-select the new interpreter in your IDE.
+    python3.12 -m venv .venv
+    ./.venv/bin/python -m pip install -r requirements.txt
+    ./.venv/bin/python -m pip check
 
-For NumPy/Pandas notebooks, create a fresh environment in `07_data_science/` and install the libraries required by the notebooks (at minimum numpy, pandas, matplotlib and jupyter for the Pandas projects, with openpyxl/pyarrow or scikit-learn where needed). Activate it and launch Jupyter from the notebook's original working directory within the moved topic. Projects 1–5 share relative data/ and figures/ folders; FinOps has its own data/ and outputs/. Select the new kernel. Do not commit generated virtual environments, keys, or local secrets.
+Use requirements-lock.txt instead wherever that is the
+project's recorded dependency file.
 
-## Verification before merging
+For packaging, also install the local project with:
 
-- Check the new folder paths in IDE run configurations, notebook kernels and any local scripts that refer to the old paths.
-- Run basic Python examples from their own folder; verify any relative file paths.
-- Run notebooks from their project folder and confirm data loads and outputs are written to the intended location.
-- Run database demos against disposable/local test databases, not production databases.
-- Run the Gemini and Streamlit apps using private local credentials and the required environment.
-- Build Docker examples from their own Dockerfile directories; check Docker Compose from its existing directory.
-- Review any remaining old absolute or root-relative paths before merging. The repository restructure is not a substitute for running the programs on your machine.
+    ./.venv/bin/python -m pip install -e .
+
+The recorded versions were tested on macOS ARM64.
+Cross-platform installation is not guaranteed.
+
+Keep NumPy, Pandas and Machine Learning environments separate.
+Select the appropriate notebook kernel and preserve relative
+dataset paths.
+
+Gemini structured-response tests reuse the chatbot environment.
+Docker application dependencies are installed inside images,
+not in a host virtual environment.
+
+Use disposable local databases and synthetic learning data.
+Keep secrets, virtual environments and generated caches
+outside Git.
