@@ -17,21 +17,15 @@ A gap-first reference library. Existing Python ecosystem, venv, pip and Git note
 | Git | [Existing commands and theory](git_and_github/) | [Isolated Git lab](git_and_github/03_isolated_git_lab.py), [recovery and workflows](git_and_github/04_recovery_and_workflows.md), [conflict/cherry-pick/reflog lab](git_and_github/05_conflict_and_recovery_lab.py) |
 | GitHub Actions | Existing conceptual notes | [CI reference](ci/README.md), [inactive workflow template](ci/python-checks.example.yml) |
 
-## Verify
+## Manual execution
 
-From this directory, Python 3.10+ and Git 2.28+:
+Practice each development tool individually.
+Create project-specific virtual environments when required.
 
-    python3 verify_new_lessons.py
+For packaging, testing and development dependencies, follow
+the [example project README](packaging/example_project/README.md).
 
-Default checks use only standard library and Git; all working files and the test Git repository are temporary. The optional full development-tool verification requires installing dev extras in an isolated environment:
-
-    python3 -m venv /tmp/mpython-phase04-dev
-    source /tmp/mpython-phase04-dev/bin/activate
-    python -m pip install -e "./packaging/example_project[dev]"
-    python -m pip check
-    python verify_new_lessons.py --dev
-
-The runner checks pytest with coverage, lint, format, mypy and a wheel/sdist build in a temporary output directory. The build may download build dependencies. It does not publish a package, push to a remote, install Git hooks into MPython or enable CI. See the [example README](packaging/example_project/README.md) for wheel installation and optional pre-commit practice.
+Install packages only inside the selected virtual environment.
 
 ## Scope
 

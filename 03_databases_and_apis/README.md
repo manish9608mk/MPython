@@ -17,29 +17,18 @@ A gap-first Python reference library. Existing SQLite, MongoDB and REST projects
 | MongoDB | [Existing CRUD, indexing, basic aggregation](mongodb/) | [Data modeling and advanced concepts](mongodb/theory/02_modeling_and_aggregation.md), [optional live lab](mongodb/project/02_queries_indexes_aggregation.py) |
 | REST APIs | [Existing requests examples](rest_api/) | [Contracts and reliability](rest_api/theory/03_contracts_and_reliability.md), [actual local HTTP client](rest_api/project/02_local_http_client.py), [idempotency and rate-limit models](rest_api/project/03_idempotency_and_rate_limit.py) |
 
-## Verification: default mode
+## Manual execution
 
-Python 3.10+ with SQLite 3.25+ (Python 3.12 recommended for consistency). From this directory:
+Run SQLite examples directly using Python's built-in sqlite3.
 
-    python3 verify_new_lessons.py
+For external database drivers and REST APIs, create or activate
+the corresponding project virtual environment.
+Install only the libraries required by the current exercise.
 
-This runs six new standard-library examples. SQLite databases are in memory; the HTTP fixture is on loopback with an ephemeral port. No external APIs, database services, credentials, or pip packages are required. All new Python labs are also syntax checked. Old interactive examples are not run automatically.
+See [PostgreSQL](postgresql/README.md) and
+[SQLAlchemy](sqlalchemy/README.md) for project instructions.
 
-## Optional dependencies and tests
-
-Create a separate virtual environment outside the repository (choose a new directory if the example path already exists):
-
-    python3 -m venv ~/venvs/mpython-phase03
-    source ~/venvs/mpython-phase03/bin/activate
-    python -m pip install -r requirements-labs.txt
-    python -m pip check
-    python verify_new_lessons.py --orm
-
-The ORM check uses in-memory SQLite. For live PostgreSQL, use the explicit setup and commands in [postgresql/README.md]; use a disposable database with restricted privileges and never embed secrets in tracked files. The live MongoDB lab similarly requires MPYTHON_MONGO_URI and MPYTHON_MONGO_DB explicitly set to a disposable local learning database. It creates and cleans up a unique collection. Run:
-
-    python mongodb/project/02_queries_indexes_aggregation.py
-
-No automatic external service connections occur in the verifier. Database-specific SQL, drivers, pooling and MongoDB behavior are only verified when the corresponding live checks run successfully. Do not infer PostgreSQL or MongoDB success from SQLite results.
+Use disposable learning databases and keep credentials private.
 
 ## Reference boundaries
 

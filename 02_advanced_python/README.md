@@ -22,18 +22,15 @@ Permanent reference library, not a beginner course. Original notes and projects 
 | Performance | New topic | [timeit, cProfile, tracemalloc](performance/01_measurement_and_profiling.py) |
 | Standard library | Existing math, collections in Phase 01 | [functools/itertools/operator](standard_library/01_functools_and_itertools.py), [datetime/regex/CSV](standard_library/02_datetime_regex_csv.py) |
 
-## Run
+## Manual execution
 
-Python 3.10+; Python 3.12 recommended for consistency with Phase 01. New examples use the standard library only. From this folder:
-
-    python3 verify_new_lessons.py
-
-Individual scripts can be run directly, for example:
+Use Python 3.12 and run each example individually.
 
     python3 oop/theory/11_attribute_lookup_and_descriptors.py
     python3 concurrency/02_processes_and_executors.py
 
-The verification runner executes the new noninteractive files in subprocesses with timeouts. It does not run all legacy interactive programs or static type checkers. New file examples use temporary directories; concurrency examples use local simulated work, not network services. Existing scripts may write files in their current working directory; run those in a suitable scratch directory.
+Most examples use the Python standard library.
+Run file-handling exercises from a suitable working directory.
 
 ## Important distinctions
 

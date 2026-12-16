@@ -38,17 +38,18 @@ The following classification describes repository coverage, not the owner's pers
 
 [Additional practice](practice/01_questions.md) and the [integrated project](projects/) are optional reference material, not a requirement to repeat previously learned concepts.
 
-## Run
+## Manual execution
 
-From this phase directory:
+Run each Python file individually from its folder.
+Basic Python examples require no external libraries.
 
+    python3 basics/hello.py
     python3 basics/01_variables_and_types.py
-    python3 collections/03_heapq_and_bisect.py
-    python3 verify_new_lessons.py
     python3 projects/student_record_manager.py
-    python3 -m unittest discover -s projects -v
 
-The verifier executes the new noninteractive examples and the project unit tests. It does not run every old interactive exercise. Run old examples from their own folder as before. See [environment setup](../MIGRATION.md).
+For project unit tests:
+
+    python3 -m unittest discover -s projects -v
 
 ## Important clarification
 

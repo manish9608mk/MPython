@@ -16,29 +16,15 @@ A gap-first reference library. Original Docker exercises and AWS service notes r
 | Observability | [Signals, SLOs and release operations](observability/README.md), [synthetic metrics example](observability/01_metrics_and_alerts.py) |
 | CI/CD | [Inactive container build template](ci/) |
 
-## Default verification
+## Manual execution
 
-From this phase folder (Python 3.10+, Bash):
+Study and run each Docker, AWS, Terraform and Kubernetes
+example individually using its project instructions.
 
-    python3 verify_new_lessons.py
+Install Python SDK dependencies inside a dedicated virtual environment.
+Use local or simulated examples before working with live cloud services.
 
-The five checks cover syntax, file/build-context layout, shell, loopback TCP/CIDR and synthetic metrics. No Docker daemon, Terraform, Kubernetes cluster, real credentials or cloud access are required.
-
-## Optional local tool checks
-
-If Docker Compose and Terraform are already installed:
-
-    python3 verify_new_lessons.py --docker-config --terraform
-
-Compose config validates the model using synthetic values; it never builds or starts containers. Terraform runs init (no backend), format check, validate and plan in a temporary copy with only the built-in provider; it never applies. Neither check proves a running deployment.
-
-The optional AWS SDK stub uses a dedicated environment:
-
-    python3 -m venv /tmp/mpython-phase06-sdk
-    /tmp/mpython-phase06-sdk/bin/python -m pip install "boto3>=1.35,<2"
-    /tmp/mpython-phase06-sdk/bin/python verify_new_lessons.py --sdk
-
-No live AWS calls. Run the Compose stack manually only if you have a suitable local Docker environment and understand resource usage, credentials and cleanup. Follow its README. Do not deploy or provision cloud resources as part of the default verification.
+Review resource costs and cleanup instructions before deployment.
 
 ## Boundaries
 

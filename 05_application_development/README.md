@@ -15,21 +15,20 @@ A gap-first reference library. Original Streamlit dashboards and Gemini chatbot 
 | Streamlit | [Existing UI and dashboard projects](streamlit/) | [Multipage dashboard with forms, cache, session state and AppTest](streamlit/project/07_reference_dashboard/) |
 | Gemini | [Original chatbot](gemini_ai/01_chatbot_using_gemini/) | [Structured output, bounded history, fake-provider tests and explicit opt-in adapter](gemini_ai/02_structured_response/) |
 
-## Verify
+## Manual execution
 
-Use Python 3.12 (recommended, consistent with earlier phases). From this phase:
+Use separate virtual environments for Gemini, Streamlit and FastAPI.
 
-    python3 verify_new_lessons.py
+Activate the relevant environment, inspect its requirements
+and install the required dependencies before running the project.
 
-Default mode compiles the new Python files only and verifies the presence of the migration and reference project files. To run application behavior, use an isolated virtual environment:
+Follow the individual project instructions:
 
-    python3 -m venv /tmp/mpython-phase05-apps
-    source /tmp/mpython-phase05-apps/bin/activate
-    python -m pip install -r requirements-labs.txt
-    python -m pip check
-    python verify_new_lessons.py --apps
+- [FastAPI Task API](fastapi/task_api/README.md)
+- [Streamlit](streamlit/)
+- [Gemini AI](gemini_ai/)
 
-The full verifier runs FastAPI HTTP integration, Alembic upgrade/downgrade/re-upgrade in a temporary SQLite database, Streamlit AppTest and fake-provider AI tests. It does not contact external APIs, enable cloud resources, or require a real API key. No existing datasets or database files are used by the new tests.
+Keep API keys and credentials private.
 
 ## Boundaries
 
