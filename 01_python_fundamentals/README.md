@@ -51,22 +51,3 @@ For project unit tests:
 
     python3 -m unittest discover -s projects -v
 
-## Important clarification
-
-- New lessons are supplied learning material, not proof of personal mastery.
-- Python's object identity is not a portable memory-address contract.
-- Set pop is arbitrary, not random; for loops can traverse unknown-length iterables.
-- Nested loops are not automatically quadratic; count actual iterations.
-- Authentication examples are educational, not production security.
-- Functions appear here for readable practice; detailed function design, namespaces/LEGB, custom iterators, context managers, exception design, OOP and internals continue in [Phase 02](../02_advanced_python/).
-- Trees, graphs, dynamic programming and full DSA coverage are beyond this foundation module.
-
-## Optional self-check
-
-- [ ] Explain types, conversions, operators, truthiness, identity and mutability.
-- [ ] Select a suitable built-in collection and explain operation costs.
-- [ ] Write comprehensions, loops and input validation independently.
-- [ ] Solve all practice tasks and verify edge cases.
-- [ ] Rebuild the student record manager and run its tests.
-
-Use this checklist only to identify gaps worth revisiting. Keep personal learning progress separate from repository coverage.
