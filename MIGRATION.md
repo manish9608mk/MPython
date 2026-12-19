@@ -78,6 +78,3 @@ Gemini structured-response tests reuse the chatbot environment.
 Docker application dependencies are installed inside images,
 not in a host virtual environment.
 
-Use disposable local databases and synthetic learning data.
-Keep secrets, virtual environments and generated caches
-outside Git.
