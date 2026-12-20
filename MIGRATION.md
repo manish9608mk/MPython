@@ -73,8 +73,3 @@ Cross-platform installation is not guaranteed.
 Keep NumPy, Pandas and Machine Learning environments separate.
 Select the appropriate notebook kernel and preserve relative
 dataset paths.
-
-Gemini structured-response tests reuse the chatbot environment.
-Docker application dependencies are installed inside images,
-not in a host virtual environment.
-
