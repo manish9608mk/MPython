@@ -70,6 +70,4 @@ For packaging, also install the local project with:
 The recorded versions were tested on macOS ARM64.
 Cross-platform installation is not guaranteed.
 
-Keep NumPy, Pandas and Machine Learning environments separate.
-Select the appropriate notebook kernel and preserve relative
-dataset paths.
+
