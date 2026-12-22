@@ -67,7 +67,4 @@ For packaging, also install the local project with:
 
     ./.venv/bin/python -m pip install -e .
 
-The recorded versions were tested on macOS ARM64.
-Cross-platform installation is not guaranteed.
-
 
