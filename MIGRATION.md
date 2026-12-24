@@ -63,8 +63,6 @@ From the relevant dependency-file directory:
 Use requirements-lock.txt instead wherever that is the
 project's recorded dependency file.
 
-For packaging, also install the local project with:
 
-    ./.venv/bin/python -m pip install -e .
 
 
