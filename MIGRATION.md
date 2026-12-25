@@ -60,8 +60,7 @@ From the relevant dependency-file directory:
     ./.venv/bin/python -m pip install -r requirements.txt
     ./.venv/bin/python -m pip check
 
-Use requirements-lock.txt instead wherever that is the
-project's recorded dependency file.
+
 
 
 
