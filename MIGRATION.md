@@ -54,11 +54,7 @@ Never commit credentials or .env files.
 
 Use Python 3.12 and a separate environment per project.
 
-From the relevant dependency-file directory:
 
-    python3.12 -m venv .venv
-    ./.venv/bin/python -m pip install -r requirements.txt
-    ./.venv/bin/python -m pip check
 
 
 
