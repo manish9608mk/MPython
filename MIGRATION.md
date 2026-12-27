@@ -52,9 +52,6 @@ Never commit credentials or .env files.
 
 ## Project-specific environments
 
-Use Python 3.12 and a separate environment per project.
-
-
 
 
 
