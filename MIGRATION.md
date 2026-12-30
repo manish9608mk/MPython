@@ -15,9 +15,6 @@ For a fresh checkout:
     git clone https://github.com/manish9608mk/MPython.git
     cd MPython
 
-Back up local configuration and data before migrating.
-Recreate virtual environments instead of moving them.
-Never commit credentials or .env files.
 
 ## New locations
 
@@ -49,9 +46,6 @@ Never commit credentials or .env files.
 | `25_aws/` | `06_cloud_and_devops/aws/` |
 | `26_numpy/` | `07_data_science/numpy/` |
 | `27_pandas/` | `07_data_science/pandas/` |
-
-## Project-specific environments
-
 
 
 
