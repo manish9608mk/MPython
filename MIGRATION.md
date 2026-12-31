@@ -10,12 +10,6 @@ For an existing clean checkout:
 
     git pull --ff-only origin main
 
-For a fresh checkout:
-
-    git clone https://github.com/manish9608mk/MPython.git
-    cd MPython
-
-
 ## New locations
 
 | Original | New |
