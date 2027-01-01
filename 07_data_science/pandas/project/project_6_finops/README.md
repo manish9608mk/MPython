@@ -368,7 +368,7 @@ By completing this project, the following skills are demonstrated:
 
 ## 13. Author
 
-**GitHub:** [manish9608mk](https://github.com/explorermkr)
+**GitHub:** [explorermkr](https://github.com/explorermkr)
 
 **Repository:** [MPython](https://github.com/explorermkr/MPython)
 
