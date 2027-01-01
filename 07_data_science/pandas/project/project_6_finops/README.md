@@ -259,7 +259,7 @@ project_6_finops/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/manish9608mk/MPython.git
+git clone https://github.com/explorermkr/MPython.git
 
 cd MPython/07_data_science/pandas/project/project_6_finops
 ```
@@ -368,9 +368,9 @@ By completing this project, the following skills are demonstrated:
 
 ## 13. Author
 
-**GitHub:** [manish9608mk](https://github.com/manish9608mk)
+**GitHub:** [manish9608mk](https://github.com/explorermkr)
 
-**Repository:** [MPython](https://github.com/manish9608mk/MPython)
+**Repository:** [MPython](https://github.com/explorermkr/MPython)
 
 **Project Location:** `07_data_science/pandas/project/project_6_finops/`
 
