@@ -6,10 +6,6 @@ This change groups topics by learning phase. The original topic-internal layouts
 
 The phase-wise structure is now available on main.
 
-For an existing clean checkout:
-
-    git pull --ff-only origin main
-
 ## New locations
 
 | Original | New |
